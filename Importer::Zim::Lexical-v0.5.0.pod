@@ -1,0 +1,34 @@
+
+=encoding utf8
+
+=head1 SYNOPSIS
+
+    use Importer::Zim::Lexical 'Scalar::Util' => 'blessed';
+    use Importer::Zim::Lexical 'Scalar::Util' =>
+      ( 'blessed' => { -as => 'typeof' } );
+
+    use Importer::Zim::Lexical 'Mango::BSON' => ':bson';
+
+    use Importer::Zim::Lexical 'Foo' => { -version => '3.0' } => 'foo';
+
+=head1 DESCRIPTION
+
+   "It's... INCREDIBLE! There's stuff down here I've never even
+    dreamed of! I'm gonna try to blow it up."
+     – Dib
+
+This is a backend for L<Importer::Zim> which gives lexical scope
+to imported subroutines.
+
+=head1 DEBUGGING
+
+You can set the C<IMPORTER_ZIM_DEBUG> environment variable
+for get some diagnostics information printed to C<STDERR>.
+
+    IMPORTER_ZIM_DEBUG=1
+
+=head1 SEE ALSO
+
+L<Importer::Zim>
+
+=cut
